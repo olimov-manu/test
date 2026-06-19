@@ -1,0 +1,33 @@
+server:
+  port: 8080
+  read_timeout: 10s
+  write_timeout: 10s
+  idle_timeout: 120s
+
+database:
+  host: mysql
+  port: 3306
+  user: taskman
+  password: taskman_secret
+  name: taskmanager
+  max_open_conns: 25
+  max_idle_conns: 10
+  conn_max_lifetime: 5m
+
+redis:
+  addr: redis:6379
+  password: ""
+  db: 0
+  pool_size: 20
+
+jwt:
+  secret: change-me-in-production-use-env-variable
+  access_ttl: 15m
+  refresh_ttl: 720h
+
+rate_limit:
+  requests_per_minute: 100
+
+log:
+  level: info
+  format: json

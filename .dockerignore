@@ -1,0 +1,12 @@
+.git
+.gitignore
+.idea
+.vscode
+*.md
+docker-compose*.yml
+Makefile
+tmp/
+vendor/
+bin/
+coverage.out
+tests/
